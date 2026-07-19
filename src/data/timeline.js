@@ -1,0 +1,51 @@
+export const TIMELINE = [
+  {
+    id: "horizon-join",
+    date: "Sep 2025 — Present",
+    type: "work",
+    title: "Joined Horizon IT Solutions",
+    description: "Started as Associate Software Developer, building Django + .NET modules for a production Hospital Management System.",
+  },
+  {
+    id: "shopping-bot",
+    date: "Sep – Dec 2025",
+    type: "project",
+    title: "Shipped AI Shopping Assistant Chatbot",
+    description: "LangChain + Django chatbot for product discovery, price comparison, and conversational recommendations.",
+  },
+  {
+    id: "delta-founded",
+    date: "2025 — Present",
+    type: "milestone",
+    title: "Founded Delta Developers",
+    description: "Launched a solo agency and shipped the AI Client Intake & Booking Platform on Django, MySQL, and the OpenAI API.",
+  },
+  {
+    id: "fullstack-cert",
+    date: "2025",
+    type: "certification",
+    title: "Full-Stack Developer Certification",
+    description: "Awarded via Horizon IT Solutions.",
+  },
+  {
+    id: "llm-cert",
+    date: "Apr – Jun 2025",
+    type: "certification",
+    title: "LLM Engineer Certification",
+    description: "Focused training in prompt engineering, LangChain, and applied LLM system design.",
+  },
+  {
+    id: "fit-quest",
+    date: "Sep – Oct 2024",
+    type: "project",
+    title: "Shipped Fit-Quest",
+    description: "A full-stack fitness tracker on .NET, ASP.NET, MongoDB, and Tailwind CSS.",
+  },
+  {
+    id: "bscs-start",
+    date: "Sep 2024",
+    type: "education",
+    title: "Started BS Computer Science",
+    description: "University of Management & Technology, Lahore — coursework in OOP, data structures & algorithms, and databases.",
+  },
+];
